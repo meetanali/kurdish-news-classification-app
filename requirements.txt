@@ -1,0 +1,8 @@
+streamlit>=1.35.0
+torch
+transformers
+pandas
+joblib
+scikit-learn
+safetensors
+plotly
